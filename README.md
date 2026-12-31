@@ -5,7 +5,7 @@ Compares three truck routes by the weather the driver will meet at each point of
 
 ## Live Demo
 
-- **Live Application:** [Launch Weather-Aware Truck Routing](YOUR_FRONTEND_URL)
+- **Live Application:** [Launch Weather-Aware Truck Routing](https://weather-aware-truck-routing-azure.vercel.app/)
 - **Backend Health Check:** [Django API](https://weather-truck-api-nu.vercel.app/api/health)
 
 **Walkthrough:** add your Loom link here
