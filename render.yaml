@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: weather-aware-truck-routing
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: CONTACT # your email or GitHub link, sent to the free APIs
+        sync: false
