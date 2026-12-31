@@ -2,7 +2,12 @@
 
 Compares three truck routes by the weather the driver will meet at each point of the trip, then recommends one. Built with Django and React.
 
-**Live app:** add your Render link here  
+
+## Live Demo
+
+- **Live Application:** [Launch Weather-Aware Truck Routing](YOUR_FRONTEND_URL)
+- **Backend Health Check:** [Django API](https://weather-truck-api-nu.vercel.app/api/health)
+
 **Walkthrough:** add your Loom link here
 
 ![Three routes from San Francisco to Salt Lake City, with the weather heatmap](docs/screenshot.jpg)
